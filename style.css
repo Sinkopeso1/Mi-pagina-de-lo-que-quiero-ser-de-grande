@@ -1,0 +1,80 @@
+h1{
+    color:blue
+}
+h2{color:blue}
+p{font-size: 20px;}
+
+ /* Fondo amarillo para el body */
+body {
+    background-color: #ffe604; /* Amarillo brillante */
+    /* background-color: #ffd54f; */ /* Amarillo más suave (opcional) */
+    /* background-color: #fff59d; */ /* Amarillo claro (opcional) */
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+/* Para que el fondo cubra toda la pantalla */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* DIVS GRIS CLARO - Varias opciones */
+
+/* Opción 1: Divs gris claro básicos */
+div {
+    background-color: #bdbdbd;
+    color: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Opción 2: Divs gris medio */
+.cuadro {
+    background-color: #7a7a7a;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Opción 3: Divs gris más claro con borde */
+.cuadro-border {
+    background-color: #8a8a8a;
+    color: white;
+    border: 2px solid #5a5a5a;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 6px;
+}
+
+
+.cuadro-hover {
+    background-color: #707070;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.cuadro-hover:hover {
+    background-color: #8a8a8a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+
+.cuadro-claro {
+    background-color: #9a9a9a;
+    color: #1a1a1a; /* Texto oscuro para mejor contraste */
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
